@@ -1,0 +1,20 @@
+{
+  "name": "@bobfromarcher/triage",
+  "publishConfig": { "access": "public" },
+  "version": "1.0.0",
+  "description": "A prioritization engine for plain-text tasks: ICE/RICE scoring, dependency-aware unblocking, and a daily plan that fits your time budget. Tasks are markdown you own. Zero dependencies.",
+  "bin": { "triage": "bin/triage.js" },
+  "main": "bin/triage.js",
+  "scripts": { "test": "node test/test.js", "start": "node bin/triage.js" },
+  "keywords": [
+    "tasks", "todo", "prioritization", "ice", "rice", "planning",
+    "productivity", "markdown", "gtd", "cli", "zero-dependency"
+  ],
+  "author": "bobfromarcher",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/bobfromarcher/triage.git" },
+  "bugs": { "url": "https://github.com/bobfromarcher/triage/issues" },
+  "homepage": "https://github.com/bobfromarcher/triage#readme",
+  "engines": { "node": ">=16" },
+  "files": ["bin/", "README.md", "LICENSE"]
+}
